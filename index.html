@@ -196,7 +196,7 @@
     </main>
 
     <footer>
-      LUANASTREAMING © <span id="year"></span> — Espacio reservado para WhatsApp y redes (añádelo después). • Todos los derechos reservados.
+      LUANASTREAMING © <span id="year"></span>  • Todos los derechos reservados.
     </footer>
   </div>
 
@@ -230,37 +230,37 @@
    =========================== */
 const services = [
   {id:'iptv', name:'IPTV', category:'stream', price:10, short:'IPTV', color:'svc-default', plan:'1 mes', desc:'IPTV — Canales en vivo, deportes y señales internacionales.'},
-  {id:'youtube', name:'YouTube Premium', category:'tools', price:10, short:'YT', color:'svc-youtube', plan:'1 mes', desc:'YouTube Premium — Sin anuncios y reproducción en background.'},
-  {id:'spotify', name:'Spotify Premium', category:'music', price:10, short:'SP', color:'svc-spotify', plan:'1 mes', desc:'Spotify — Música offline y sin anuncios.'},
-  {id:'directv', name:'DirecTV Go', category:'stream', price:22, short:'DTV', color:'svc-default', plan:'1 mes', desc:'DirecTV Go — TV en vivo y canales premium.'},
-  {id:'disney', name:'Disney+', category:'stream', price:8, short:'D+', color:'svc-disney', plan:'1 mes', desc:'Disney+ — Películas, series, Marvel y Star Wars.'},
-  {id:'prime', name:'Prime Video', category:'stream', price:6, short:'P+', color:'svc-prime', plan:'1 mes', desc:'Prime Video — Amazon Originals y películas.'},
-  {id:'max', name:'Max (HBO)', category:'stream', price:10, short:'Max', color:'svc-hbo', plan:'1 mes', desc:'Max / HBO — Estrenos y series exclusivas.'},
-  {id:'netflix', name:'Netflix', category:'stream', price:10, short:'N', color:'svc-netflix', plan:'1 mes', desc:'Netflix — Perfil Premium y catálogo amplio.'},
+  {id:'youtube', name:'YouTube Premium', category:'tools', price:5, short:'YT', color:'svc-youtube', plan:'1 mes', desc:'YouTube Premium — Sin anuncios y reproducción en background.'},
+  {id:'spotify', name:'Spotify Premium', category:'music', price:7, short:'SP', color:'svc-spotify', plan:'1 mes', desc:'Spotify — Música offline y sin anuncios.'},
+  {id:'directv', name:'DirecTV Go', category:'stream', price:20, short:'DTV', color:'svc-default', plan:'1 mes', desc:'DirecTV Go — TV en vivo y canales premium.'},
+  {id:'disney', name:'Disney+', category:'stream', price:10, short:'D+', color:'svc-disney', plan:'1 mes', desc:'Disney+ — Películas, series, Marvel y Star Wars.'},
+  {id:'prime', name:'Prime Video', category:'stream', price:5, short:'P+', color:'svc-prime', plan:'1 mes', desc:'Prime Video — Amazon Originals y películas.'},
+  {id:'max', name:'Max (HBO)', category:'stream', price:5, short:'Max', color:'svc-hbo', plan:'1 mes', desc:'Max / HBO — Estrenos y series exclusivas.'},
+  {id:'netflix', name:'Netflix', category:'stream', price:12, short:'N', color:'svc-netflix', plan:'1 mes', desc:'Netflix — Perfil Premium y catálogo amplio.'},
   {id:'paramount', name:'Paramount+', category:'stream', price:5, short:'PM', color:'svc-default', plan:'1 mes', desc:'Paramount+ — Series y eventos.'},
-  {id:'viki', name:'Rakuten Viki', category:'stream', price:10, short:'Viki', color:'svc-default', plan:'1 mes', desc:'Viki — Dramas y contenido asiático.'},
+  {id:'viki', name:'Rakuten Viki', category:'stream', price:6, short:'Viki', color:'svc-default', plan:'1 mes', desc:'Viki — Dramas y contenido asiático.'},
   {id:'vix', name:'Vix+', category:'stream', price:5, short:'Vix+', color:'svc-vix', plan:'1 mes', desc:'Vix+ — Contenido latino y películas.'},
-  {id:'crunchy', name:'Crunchyroll Fan', category:'stream', price:6, short:'CR', color:'svc-default', plan:'1 mes', desc:'Crunchyroll — Anime y catálogo premium.'},
-  {id:'canva', name:'CANVA Pro', category:'tools', price:6, short:'Cv', color:'svc-default', plan:'1 mes', desc:'Canva Pro — Recursos y plantillas premium.'},
-  {id:'capcut', name:'CapCut Premium', category:'tools', price:10, short:'Cap', color:'svc-default', plan:'1 mes', desc:'CapCut Pro — Herramientas avanzadas de edición.'},
-  {id:'flujo', name:'FLUJO TV', category:'stream', price:15, short:'Flujo', color:'svc-default', plan:'1 mes', desc:'FLUJO TV — Paquete latino y canales.'},
+  {id:'crunchy', name:'Crunchyroll Fan', category:'stream', price:5, short:'CR', color:'svc-default', plan:'1 mes', desc:'Crunchyroll — Anime y catálogo premium.'},
+  {id:'canva', name:'CANVA Pro', category:'tools', price:5, short:'Cv', color:'svc-default', plan:'1 mes', desc:'Canva Pro — Recursos y plantillas premium.'},
+  {id:'capcut', name:'CapCut Premium', category:'tools', price:8, short:'Cap', color:'svc-default', plan:'1 mes', desc:'CapCut Pro — Herramientas avanzadas de edición.'},
+  {id:'flujo', name:'FLUJO TV', category:'stream', price:10, short:'Flujo', color:'svc-default', plan:'1 mes', desc:'FLUJO TV — Paquete latino y canales.'},
   {id:'tidal', name:'Tidal', category:'music', price:10, short:'TID', color:'svc-default', plan:'1 mes', desc:'Tidal — Música en alta fidelidad.'},
   {id:'fanatiz', name:'Fanatiz', category:'stream', price:5, short:'Fan', color:'svc-default', plan:'1 mes', desc:'Fanatiz — Deportes y fútbol en vivo.'},
   {id:'apple', name:'Apple Music', category:'music', price:10, short:'', color:'svc-default', plan:'1 mes', desc:'Apple Music — Radio, playlists y exclusivas.'},
   {id:'claro', name:'Claro Video', category:'stream', price:5, short:'CV', color:'svc-default', plan:'1 mes', desc:'Claro Video — Películas y estrenos.'},
   {id:'plex', name:'Plex', category:'stream', price:5, short:'Plex', color:'svc-default', plan:'1 mes', desc:'Plex — Mediateca y streaming personal.'},
-  {id:'telelatino', name:'TeleLatino', category:'stream', price:5, short:'TL', color:'svc-default', plan:'1 mes', desc:'TeleLatino — Canales latinos y entretenimiento.'},
+  {id:'telelatino', name:'TeleLatino', category:'stream', price:8, short:'TL', color:'svc-default', plan:'1 mes', desc:'TeleLatino — Canales latinos y entretenimiento.'},
   {id:'deezer', name:'Deezer', category:'music', price:10, short:'Dee', color:'svc-default', plan:'1 mes', desc:'Deezer — Música y playlists inteligentes.'},
   {id:'magis', name:'MagisTV', category:'stream', price:5, short:'Mag', color:'svc-default', plan:'1 mes', desc:'MagisTV — Contenido selecto.'},
-  {id:'cine', name:'Cineplanet', category:'stream', price:5, short:'Cine', color:'svc-default', plan:'1 mes', desc:'Cineplanet — Acceso a estrenos (según plan).'},
-  {id:'movistar', name:'Movistar TV', category:'stream', price:22, short:'Mov', color:'svc-default', plan:'1 mes', desc:'Movistar TV — Paquetes completos.'},
-  {id:'drama', name:'Drama Box', category:'stream', price:5, short:'Dra', color:'svc-default', plan:'1 mes', desc:'Drama Box — Series y dramas.'},
-  {id:'universal', name:'Universal++', category:'stream', price:5, short:'Uni', color:'svc-default', plan:'1 mes', desc:'Universal++ — Películas y más.'},
-  {id:'chatgpt', name:'ChatGPT Plus', category:'tools', price:13, short:'GPT+', color:'svc-default', plan:'1 mes', desc:'ChatGPT Plus — Acceso mejorado a IA.'},
+  {id:'cine', name:'Cineplanet', category:'stream', price:39.9, short:'Cine', color:'svc-default', plan:'1 mes', desc:'Cineplanet — Acceso a estrenos (según plan).'},
+  {id:'movistar', name:'Movistar TV', category:'stream', price:15, short:'Mov', color:'svc-default', plan:'1 mes', desc:'Movistar TV — Paquetes completos.'},
+  {id:'drama', name:'Drama Box', category:'stream', price:15, short:'Dra', color:'svc-default', plan:'1 mes', desc:'Drama Box — Series y dramas.'},
+  {id:'universal', name:'Universal++', category:'stream', price:12, short:'Uni', color:'svc-default', plan:'1 mes', desc:'Universal++ — Películas y más.'},
+  {id:'chatgpt', name:'ChatGPT Plus', category:'tools', price:15, short:'GPT+', color:'svc-default', plan:'1 mes', desc:'ChatGPT Plus — Acceso mejorado a IA.'},
 
   /* Adultos (opcionales) */
-  {id:'brazzers', name:'Brazzers', category:'adult', price:14, short:'Bz', color:'svc-default', plan:'1 mes', desc:'Contenido adulto (opcional).'},
-  {id:'pornhub', name:'PornHub Premium', category:'adult', price:14, short:'PH', color:'svc-default', plan:'1 mes', desc:'Contenido adulto (opcional).'},
+  {id:'brazzers', name:'Brazzers', category:'adult', price:10, short:'Bz', color:'svc-default', plan:'1 mes', desc:'Contenido adulto (opcional).'},
+  {id:'pornhub', name:'PornHub Premium', category:'adult', price:20, short:'PH', color:'svc-default', plan:'1 mes', desc:'Contenido adulto (opcional).'},
   {id:'xvideos', name:'XVideos Premium', category:'adult', price:8, short:'XV', color:'svc-default', plan:'1 mes', desc:'Contenido adulto (opcional).'}
 ];
 
@@ -414,7 +414,7 @@ function openModal(idx){
     </div>
     <div class="modal-section">
       <h4>📱 Pedido</h4>
-      <p class="modal-small">Puedes seleccionar el servicio y luego pulsar "Pedir ahora" (espacio reservado para WhatsApp).</p>
+      <p class="modal-small">Puedes seleccionar el servicio y luego pulsar "Pedir ahora" 929598051.</p>
     </div>
   `;
   modalOverlay.style.display = 'flex';
@@ -440,7 +440,7 @@ document.getElementById('modalOrder').addEventListener('click', () => {
   const total = Array.from(cart).reduce((acc,i) => acc + (services[i]?.price || 0), 0);
   const text = encodeURIComponent(`Hola, quiero contratar: ${chosen}. Total: ${fmt(total)}. Mi usuario: ____`);
   // Reemplaza el número de ejemplo por tu WhatsApp real cuando lo tengas
-  window.open('https://wa.me/51929688960?text=' + text, '_blank');
+  window.open('https://wa.me/51929598051?text=' + text, '_blank');
 });
 
 /* ===========================
